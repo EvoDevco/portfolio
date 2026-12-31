@@ -159,6 +159,13 @@ footer a {
     margin: 0 0.5rem;
 }
 
-footer a:hover {
+footer a:hover,
+footer a:focus-visible {
     color: var(--accent-purple);
+    text-decoration: underline;
+}
+
+footer a:focus-visible {
+    outline: 2px solid var(--accent-purple);
+    outline-offset: 3px;
 }
